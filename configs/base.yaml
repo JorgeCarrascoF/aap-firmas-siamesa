@@ -1,0 +1,31 @@
+nombre: base
+semilla: 42
+
+datos:
+  alto: 155
+  ancho: 220
+  n_val: 10   # firmantes
+  n_test: 10  # firmantes
+  pares_por_epoca: 6000
+  prop_positivos: 0.5
+  prob_falsa_habil: 0.8  # el resto de negativos son genuinas de otro firmante
+  aumentar: true
+
+modelo:
+  tipo: signet  # signet o resnet18
+  dim_embedding: 128
+  preentrenado: false
+  congelar: false
+  stride_conv1: 2  # en el SigNet original es 1, pero no cabe en 4 GB
+  dropout: 0.3
+
+entrenamiento:
+  entrenar: true
+  perdida: contrastiva  # contrastiva o triplete
+  margen: 1.0
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  batch: 32
+  epocas: 30
+  paciencia: 6
+  num_workers: 2

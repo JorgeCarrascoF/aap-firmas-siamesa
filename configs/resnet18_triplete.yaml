@@ -1,0 +1,9 @@
+hereda: base.yaml
+nombre: resnet18_triplete
+modelo:
+  tipo: resnet18
+  preentrenado: true
+entrenamiento:
+  perdida: triplete
+  margen: 0.5
+  lr: 5.0e-5

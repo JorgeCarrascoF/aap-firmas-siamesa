@@ -1,0 +1,4 @@
+hereda: base.yaml
+nombre: signet_contrastiva_sin_aug
+datos:
+  aumentar: false

@@ -1,0 +1,7 @@
+hereda: base.yaml
+nombre: resnet18_contrastiva
+modelo:
+  tipo: resnet18
+  preentrenado: true
+entrenamiento:
+  lr: 5.0e-5

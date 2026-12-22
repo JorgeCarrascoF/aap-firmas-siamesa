@@ -1,0 +1,8 @@
+hereda: base.yaml
+nombre: resnet18_congelada
+modelo:
+  tipo: resnet18
+  preentrenado: true
+  congelar: true
+entrenamiento:
+  entrenar: false
